@@ -1,4 +1,4 @@
-= Unreleased =
+= 2.2.4 =
 * Changed: tested up to WordPress 7.2
 
 = 2.2.3 =
