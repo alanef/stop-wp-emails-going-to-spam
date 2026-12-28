@@ -3,7 +3,7 @@
 Plugin Name: Stop WP Emails Going to Spam
 Plugin URI: https://fullworksplugins.com/products/stop-wp-emails-going-to-spam/
 Description: Fixes WordPress PHP-Mailer emails going to spam/junk folders. The default settings often resolve the issue.
-Version: 2.2.1
+Version: 2.2.3
 Author: Alan Fuller
 Requires at least: 4.8.1
 Requires PHP: 7.4
@@ -25,7 +25,7 @@ if (!defined('WPINC')) {
 }
 if (!function_exists('Stop_Wp_Emails_Going_To_Spam\run_Stop_Wp_Emails_Going_To_Spam')) {
     define('STOP_WP_EMAILS_GOING_TO_SPAM_PLUGIN_DIR', plugin_dir_path(__FILE__));
-    define('STOP_WP_EMAILS_GOING_TO_SPAM_PLUGIN_VERSION', '2.2.1');
+    define('STOP_WP_EMAILS_GOING_TO_SPAM_PLUGIN_VERSION', '2.2.3');
 
 // Include the autoloader so we can dynamically include the classes.
 	require_once STOP_WP_EMAILS_GOING_TO_SPAM_PLUGIN_DIR . 'includes/vendor/autoload.php';
@@ -44,13 +44,7 @@ if (!function_exists('Stop_Wp_Emails_Going_To_Spam\run_Stop_Wp_Emails_Going_To_S
 	    register_activation_hook(__FILE__, array('\Stop_Wp_Emails_Going_To_Spam\Includes\Activator', 'activate'));
 
 
-
-	    /**
-	     * The code that runs during plugin uninstall.
-	     * This action is documented in includes/class-uninstall.php
-	     */
-	    register_uninstall_hook(__FILE__, array('\Stop_Wp_Emails_Going_To_Spam\Includes\Uninstall', 'uninstall'));
-	    ;
+	    // Uninstall is handled by uninstall.php.
 	    new \Fullworks_Free_Plugin_Lib\Main('stop-wp-emails-going-to-spam/stop-wp-emails-going-to-spam.php',
 		    admin_url( 'options-general.php?page=stop-wp-emails-going-to-spam-settings' ),
 		    'SWEGTS',

@@ -2,8 +2,9 @@
 Contributors: alanfuller, fullworks
 Donate Link: https://ko-fi.com/wpalan
 Tags: email, spam, envelope sender, phpmail, phpmailer
-Tested up to: 6.9
-Stable tag: 2.2.1
+Tested up to: 7.1
+Stable tag: 2.2.3
+Type: free
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -51,6 +52,10 @@ Once activated you will be taken to the settings page.  The default settings are
 = Can You Help Me Investigate Why Email Goes To Spam=
 
 This plugin is provided for free and any support is totally voluntary.
+
+= How can I report security bugs? =
+
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/9e5fbc97-6c43-4d11-a8cb-74b381d31205)
 
 == Changelog ==
 [Change log](https://fullworksplugins.com/docs/stop-wp-emails-going-to-spam/usage-stop-wp-emails-going-to-spam/change-log-2/)
