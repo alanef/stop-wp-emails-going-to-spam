@@ -24,6 +24,9 @@ docs
 Thumbs.db
 .idea
 .vscode
+.gitattributes
+.wp-env.json
+.wp-env.override.json
 .travis.yml
 circle.yml
 yarn.lock
