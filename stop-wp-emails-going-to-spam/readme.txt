@@ -2,7 +2,7 @@
 Contributors: alanfuller, fullworks
 Donate Link: https://ko-fi.com/wpalan
 Tags: email, spam, envelope sender, phpmail, phpmailer
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 2.2.3
 Type: free
 License: GPLv3 or later
